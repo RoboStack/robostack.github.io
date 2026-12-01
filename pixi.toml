@@ -4,7 +4,7 @@ channels = ["https://prefix.dev/conda-forge"]
 platforms = ["osx-arm64", "linux-64", "win-64"]
 
 [feature.site.dependencies]
-pnpm = ">=12.4.1,<13"
+pnpm = ">=12.25.1,<13"
 ghp-import = ">=2.1.0,<3"
 
 [feature.site.tasks]
@@ -49,10 +49,10 @@ svelte-check = {
 }
 
 [feature.lint.dependencies]
-ruff = ">=0.17.3,<0.18"
-typos = ">=1.51.1,<2"
-zizmor = ">=1.31.1,<2"
-ty = ">=0.0.95,<0.0.96"
+ruff = ">=0.17.6,<0.18"
+typos = ">=1.52.2,<2"
+zizmor = ">=1.33.1,<2"
+ty = ">=0.0.115,<0.0.116"
 
 [feature.lint.tasks]
 ruff-check = {
@@ -82,8 +82,8 @@ lint = {
 
 [feature.scripts.dependencies]
 pyyaml = ">=6.0.3,<7"
-py-rattler = ">=0.28.1,<0.29"
-niquests = ">=3.21.2,<4"
+py-rattler = ">=0.29.0,<0.30"
+niquests = ">=3.21.3,<4"
 pytest = ">=9.2.0,<10"
 
 [feature.scripts.tasks]
